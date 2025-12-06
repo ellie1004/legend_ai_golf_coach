@@ -1,0 +1,8 @@
+{
+  "name": "Copy of The Ultimate Golf Coach",
+  "description": "당신의 주머니 속 마스터스. 전설적인 페르소나와 제미나이 비전 분석을 갖춘 세계에서 가장 진보된 AI 골프 코치. (The Masters in Your Pocket. The world's most advanced AI golf coach featuring legendary personas and Gemini Vision analysis.)",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
